@@ -1,8 +1,5 @@
 # abc-triples-catalog
 
-[![verify](https://github.com/<github-user>/abc-triples-catalog/actions/workflows/verify.yml/badge.svg)](https://github.com/<github-user>/abc-triples-catalog/actions)
-[![DOI](https://zenodo.org/badge/DOI/<zenodo-doi>.svg)](https://doi.org/<zenodo-doi>)
-
 A reproducible, machine-verifiable catalog of **abc triples** (coprime positive integers
 `a + b = c` with `rad(abc) < c`) found by independent searches, with provenance and
 search-coverage records.
