@@ -6,7 +6,7 @@ search-coverage records.
 
 > **Status:** early draft. Every row is verified with exact integer arithmetic. **Novelty is not
 > asserted:** rows are marked `novelty_status = unchecked` until compared against the
-> existing tables (see [Relation to existing catalogs](#relation-to-existing-catalogs)).
+> existing tables.
 
 ## Definitions
 
