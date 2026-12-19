@@ -84,7 +84,7 @@ that the stated factorization multiplies back to `a`, `b`, `c`, that every liste
 
 Validation of the pipeline: the radical-bucket search reproduces the 31 triples with `q > 1.4`
 and `c < 4·10^8` (including Reyssat's 2 + 3^10·109 = 23^5, q = 1.6299, and 11^2 + 3^2·5^6·7^3 = 2^21·23)
-and agrees with brute force for `c < 3·10^4`. See `scripts/README.md`.
+and agrees with brute force for `c < 3·10^4`.
 
 ## Coverage log (`data/coverage.csv`)
 
@@ -98,13 +98,11 @@ Negative results matter. Examples of entries:
 
 ## Relation to existing catalogs
 
-- Bart de Smit's ABC triples tables (Leiden) are the reference collection. Maintain here a list of
-  the sets that were compared and when (`docs/methods.md`).
+- Bart de Smit's ABC triples tables (Leiden) are the reference collection.
 - ABC@Home enumerated all triples with `c < 10^18` and found many more below `2^63`
   (not exhaustive). Rows with `c < 10^18` should be present in the exhaustive tables;
   anything new there needs scrutiny.
-- `compare_desmit.py` sets `novelty_status` to `known` or `new`. Until it is run on a row the
-  value stays `unchecked`.
+
 
 ## Contributing
 
@@ -113,18 +111,7 @@ Negative results matter. Examples of entries:
 3. Add the search to `data/coverage.csv`, including its bounds and whether it was exhaustive.
 4. Do not claim novelty without running the comparison script.
 
-## Citation
 
-See `CITATION.cff`. Please cite the Zenodo DOI of the release you used.
-
-## License
-
-Code: MIT. Data: CC0-1.0 (or CC-BY-4.0, your choice).
-
-## Acknowledgements
-
-Bart de Smit and the ABC@Home project for the reference tables; the open-source tools used
-(SymPy, mpmath).
 
 ## Changelog
 
